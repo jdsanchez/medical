@@ -1,0 +1,100 @@
+.dashboardLayout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.mainContent {
+  flex: 1;
+  margin-left: 280px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.contentArea {
+  flex: 1;
+  padding: 2rem;
+  background: var(--bg-secondary);
+  overflow-y: auto;
+}
+
+.welcomeSection {
+  margin-bottom: 2rem;
+}
+
+.gridLayout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 2rem;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.statsSection,
+.progressSection,
+.calendarSection,
+.eventsSection {
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 1400px) {
+  .gridLayout {
+    grid-template-columns: 1fr 350px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .gridLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .rightColumn {
+    grid-row: 3;
+  }
+}
+
+@media (max-width: 1024px) {
+  .mainContent {
+    margin-left: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    margin-left: 70px;
+  }
+
+  .contentArea {
+    padding: 1.5rem;
+  }
+
+  .gridLayout {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainContent {
+    margin-left: 0;
+  }
+
+  .contentArea {
+    padding: 1rem;
+  }
+
+  .gridLayout {
+    gap: 1rem;
+  }
+}

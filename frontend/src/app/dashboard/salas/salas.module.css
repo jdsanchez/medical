@@ -1,0 +1,305 @@
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 0.5rem 0;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.addButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.addButton:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.addIcon {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Filtros */
+.filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.searchBox {
+  flex: 1;
+  min-width: 250px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.filterSelect {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+/* Grid de Salas */
+.salasGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.salaCard {
+  background: var(--bg-primary);
+  border: 2px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: all 0.3s;
+  position: relative;
+}
+
+.salaCard:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(0, 102, 204, 0.1);
+  transform: translateY(-2px);
+}
+
+.salaCard.ocupada {
+  border-color: #e74c3c;
+  background: linear-gradient(135deg, var(--bg-primary) 0%, rgba(231, 76, 60, 0.05) 100%);
+}
+
+/* Número Grande */
+.numeroGrande {
+  font-size: 4rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--primary-color);
+  line-height: 1;
+  padding: 1rem 0;
+  border-bottom: 2px solid var(--border-color);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ocupada .numeroGrande {
+  color: #e74c3c;
+}
+
+/* Información de la Sala */
+.salaInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.salaHeader {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.tipoBadge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.tipo-habitacion {
+  background: #3498db;
+  color: white;
+}
+
+.tipo-cirugia {
+  background: #e74c3c;
+  color: white;
+}
+
+.tipo-emergencia {
+  background: #e67e22;
+  color: white;
+}
+
+.tipo-uci {
+  background: #9b59b6;
+  color: white;
+}
+
+.tipo-consulta {
+  background: #2ecc71;
+  color: white;
+}
+
+.estadoBadge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.estadoBadge.disponible {
+  background: rgba(46, 204, 113, 0.1);
+  color: #27ae60;
+}
+
+.estadoBadge.ocupada {
+  background: rgba(231, 76, 60, 0.1);
+  color: #c0392b;
+}
+
+.detalle {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.detalle strong {
+  color: var(--text-primary);
+  margin-right: 0.25rem;
+}
+
+.descripcion {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  padding: 0.5rem;
+  background: var(--bg-secondary);
+  border-radius: 6px;
+}
+
+.precio {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  padding: 0.5rem;
+  background: rgba(0, 102, 204, 0.05);
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* Acciones */
+.salaActions {
+  display: flex;
+  gap: 0.5rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1rem;
+}
+
+.toggleButton,
+.editButton,
+.deleteButton {
+  flex: 1;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.toggleButton {
+  background: var(--primary-color);
+  color: white;
+}
+
+.toggleButton:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.editButton {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.editButton:hover {
+  background: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.deleteButton {
+  background: #fee;
+  color: #c0392b;
+  padding: 0.6rem 0.75rem;
+  flex: 0;
+}
+
+.deleteButton:hover {
+  background: #e74c3c;
+  color: white;
+}
+
+/* Estados */
+.loading,
+.emptyState {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .salasGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .numeroGrande {
+    font-size: 3rem;
+  }
+
+  .salaActions {
+    flex-direction: column;
+  }
+
+  .deleteButton {
+    flex: 1;
+  }
+}
